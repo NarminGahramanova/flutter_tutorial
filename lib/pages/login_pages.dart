@@ -44,7 +44,7 @@ class LoginPage extends StatelessWidget {
                           if (value == null || value.isEmpty) {
                             return "Please enter some email adress!";
                           } else if (!emailValid.hasMatch(value)) {
-                            return "Please enter a valid email adressf ";
+                            return "Please enter a valid email adress! ";
                           } else {
                             return null;
                           }
